@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R.PACE HUB | Marketing e vendas para empresas de mentoria</title>
+<meta name="description" content="R.PACE HUB MARKETING LTDA, CNPJ 65.831.790/0001-00. Marketing e vendas para empresas de mentoria.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, curto, cartão de visita da empresa
+   IDEA: a placa de bronze na porta do escritório, com o nome e os dados oficiais
+   PICTURE: bloco de dados como placa, com régua fina
+   COLOUR and TYPE: verde #00463c, branco, lima claro #e6f5c8; Inter Tight + Inter
+   LAYOUT: faixa verde com nome e descrição, placa de dados, rodapé */
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0b1512);--ink:light-dark(#10211d,#e9f2ee);--muted:light-dark(#4b5f59,#a9bcb5);--green:#00463c;--lime:#e6f5c8;--line:light-dark(#d5e2dc,#24413a);--plate:light-dark(#f4f9f2,#12231f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1040px;margin:0 auto}
+header{background:var(--green);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.mark{font:700 20px/1 "Inter Tight",sans-serif;letter-spacing:.01em}
+.mark span{color:var(--lime)}
+.top a{color:var(--lime);text-decoration:none;font-weight:500}
+.top a:hover,.top a:focus-visible{text-decoration:underline}
+.hero{padding-top:clamp(40px,7vw,96px);padding-bottom:clamp(40px,7vw,96px)}
+h1{font:700 clamp(32px,5vw,52px)/1.05 "Inter Tight",sans-serif;margin:0 0 18px;text-wrap:balance;max-width:16ch}
+.lead{font-size:17px;max-width:58ch;margin:0;color:#d9ebe4}
+.areas{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.areas li{border:1px solid rgba(230,245,200,.45);color:var(--lime);border-radius:999px;padding:7px 14px;font-size:15px}
+h2{font:700 26px/1.2 "Inter Tight",sans-serif;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 24px}
+.plate{background:var(--plate);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,36px);box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 14px 30px -22px rgba(0,70,60,.45)}
+dl{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);margin:0}
+dt,dd{padding:14px 0;border-top:1px solid var(--line);margin:0}
+dt{color:var(--muted);font-size:15px;padding-right:16px}
+dd{font-weight:500}
+dt:first-of-type,dd:first-of-type{border-top:0}
+.nw{white-space:nowrap}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.reveal{animation:up .7s ease-out both}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.reveal{animation:none}}
+@media(max-width:600px){dl{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0}dd{border-top:0;padding-top:4px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="band wrap top">
+    <div class="mark">R.PACE <span>HUB</span></div>
+    <a href="mailto:thiago@rpacehub.com">thiago@rpacehub.com</a>
+  </div>
+  <div class="band wrap hero reveal">
+    <h1>Marketing e vendas para empresas de mentoria</h1>
+    <p class="lead">Ajudamos empresários donos de mentoria a atrair público qualificado, agendar mais reuniões e vender mais.</p>
+    <ul class="areas">
+      <li>Produção de conteúdo</li>
+      <li>Social selling</li>
+      <li>Estruturação de mentorias</li>
+      <li>Comercial</li>
+    </ul>
+  </div>
+</header>
+
+<main class="band wrap">
+  <h2>Dados da empresa</h2>
+  <p class="sub">Informações conforme o cadastro na Receita Federal.</p>
+  <div class="plate reveal">
+    <dl>
+      <dt>Razão social</dt><dd>R.PACE HUB MARKETING LTDA</dd>
+      <dt>CNPJ</dt><dd class="nw">65.831.790/0001-00</dd>
+      <dt>Endereço</dt><dd>Rua Raphael Dias da Silva, 75, Pavimento 6, Sala 605, Parque Campolim, Sorocaba/SP, <span class="nw">CEP 18048-120</span></dd>
+      <dt>Telefone</dt><dd class="nw">+55 43 99926-4523</dd>
+      <dt>E-mail</dt><dd>thiago@rpacehub.com</dd>
+      <dt>Site</dt><dd>rpacehub.com</dd>
+    </dl>
+  </div>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <span>R.PACE HUB MARKETING LTDA · CNPJ <span class="nw">65.831.790/0001-00</span></span>
+    <span>© 2026</span>
+  </div>
+</footer>
+</body>
+</html>
